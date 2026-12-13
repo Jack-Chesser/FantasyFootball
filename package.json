@@ -1,0 +1,33 @@
+{
+  "name": "fantasyfootball",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "setup": "node database/setup.js",
+    "seed": "node seeders/seed.js",
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jack-Chesser/FantasyFootball.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Jack-Chesser/FantasyFootball/issues"
+  },
+  "homepage": "https://github.com/Jack-Chesser/FantasyFootball#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "jest": "^30.5.2",
+    "nodemon": "^3.1.14",
+    "sequelize": "^6.37.8",
+    "sqlite3": "^6.0.1",
+    "supertest": "^7.3.2"
+  }
+}
